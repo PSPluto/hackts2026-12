@@ -1093,6 +1093,11 @@ MonoBehaviour:
   collectArea: {fileID: 1082679594}
   inventory: {fileID: 2093206562}
   pointManager: {fileID: 1330556484}
+  SoundLevel1: {fileID: 8300000, guid: c02fca69ecd19d84786d4966bb35cc4d, type: 3}
+  level2Threshold: 200
+  SoundLevel2: {fileID: 8300000, guid: e31ba0b78ff2d024c80422f5686b305e, type: 3}
+  level3Threshold: 300
+  SoundLevel3: {fileID: 8300000, guid: 52f469a15e8c1a8408cbbde474e1ad4d, type: 3}
 --- !u!1 &1330556483
 GameObject:
   m_ObjectHideFlags: 0
@@ -1184,6 +1189,14 @@ PrefabInstance:
     - target: {fileID: 3518416305498166832, guid: 77b2a424bd3a46a41ade8fd0ee40df3e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4321253519469106689, guid: 77b2a424bd3a46a41ade8fd0ee40df3e, type: 3}
+      propertyPath: Point
+      value: 1000
+      objectReference: {fileID: 0}
+    - target: {fileID: 4321253519469106689, guid: 77b2a424bd3a46a41ade8fd0ee40df3e, type: 3}
+      propertyPath: pointMultiply
+      value: 1000
       objectReference: {fileID: 0}
     - target: {fileID: 6359577619954408930, guid: 77b2a424bd3a46a41ade8fd0ee40df3e, type: 3}
       propertyPath: m_Name
