@@ -28,6 +28,8 @@ namespace Bullet
         protected virtual void OnMove()
         {
         }
-        
+        protected virtual void OnCollisionEnter(Collision collision)
+        {
+        }
     }
 }

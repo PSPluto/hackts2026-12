@@ -19,7 +19,7 @@ namespace Bullet
             _rb.AddForce(gameObject.transform.forward * Time.fixedDeltaTime, ForceMode.Acceleration);
         }
 
-        void OnCollisionEnter(Collision collision)
+        protected override void OnCollisionEnter(Collision collision)
         {
             Collider[] Cards = Physics.OverlapSphere(gameObject.transform.position, 2f);
             foreach (var c in Cards)
