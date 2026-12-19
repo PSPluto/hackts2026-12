@@ -39,4 +39,6 @@ public class CameraController : MonoBehaviour
         // マウスの移動量（Delta）を取得
         lookInput = value.Get<Vector2>();
     }
+    
+    
 }

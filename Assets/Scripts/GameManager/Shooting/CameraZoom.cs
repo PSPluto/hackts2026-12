@@ -3,12 +3,20 @@ using UnityEngine.InputSystem;
 
 public class CameraZoom : MonoBehaviour
 {
-    private Camera cam;
-    private float _normalView;
-    private float _zoomView;
-
-    public void OnZoom(InputValue value)
+    [SerializeField] private Camera cam;
+    private float ZoomView = 20f;
+    private float NormalView = 60f;
+    
+    void Update()
     {
-        Debug.Log("Zoom");
+        var Value = Keyboard.current.spaceKey.isPressed;
+        if (Value)
+        {
+            cam.fieldOfView = ZoomView;
+        }
+        else
+        {
+            cam.fieldOfView = NormalView;
+        }
     }
 }
