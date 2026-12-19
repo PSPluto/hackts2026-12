@@ -18,7 +18,7 @@ namespace Card
         private readonly List<GameObject> cardListCache = new();
 
         private const float SelectedScale = 1.5f;
-        private const float AnimationSpeed = 0.3f;
+        [SerializeField]private float AnimationSpeed = 0.3f;
         private const float RotationFactor = 0.05f;
         private const float ScrollThreshold = 1f;
 

@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 265513753}
   - component: {fileID: 265513755}
   - component: {fileID: 265513754}
+  - component: {fileID: 265513756}
   m_Layer: 5
   m_Name: ScoreText
   m_TagString: Untagged
@@ -256,6 +257,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 265513752}
   m_CullTransparentMesh: 1
+--- !u!114 &265513756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 265513752}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9240b0c6ba06b9f4b81b2a036cc93f44, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  tmp: {fileID: 265513754}
 --- !u!1 &681272885
 GameObject:
   m_ObjectHideFlags: 0
@@ -320,7 +334,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: MainGamescene
+          m_StringArgument: Title scene
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!95 &681272888
@@ -840,7 +854,7 @@ GameObject:
   - component: {fileID: 1327482590}
   - component: {fileID: 1327482589}
   m_Layer: 5
-  m_Name: ScoreText
+  m_Name: titleText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1534,7 +1548,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: MainGamescene
+          m_StringArgument: ShootingTest
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!95 &2093328648

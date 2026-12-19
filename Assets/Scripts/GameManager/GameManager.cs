@@ -12,4 +12,9 @@ public class SceneChanger : MonoBehaviour
     {
         SceneManager.LoadScene("MainGames");
     }
+
+    private void LoadResult()
+    {
+        SceneManager.LoadScene("Result");
+    }
 }

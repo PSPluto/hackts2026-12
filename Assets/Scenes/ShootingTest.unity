@@ -707,6 +707,7 @@ MonoBehaviour:
   _DefaultBulletPrefab: {fileID: 7323597066166004181, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
   _CardInventory: {fileID: 2093206562}
   _BulletSpawnPoint: {fileID: 200719215}
+  remainingActionCount: 12
 --- !u!1001 &530369405
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -907,9 +908,9 @@ Transform:
   m_GameObject: {fileID: 1082679589}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 2, z: 4}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalPosition: {x: 0, y: -5.65, z: 4}
+  m_LocalScale: {x: 5, y: 5, z: 5}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -948,6 +949,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardCollectArea
   collectArea: {fileID: 1082679594}
   inventory: {fileID: 2093206562}
+  pointManager: {fileID: 0}
 --- !u!1 &1530268604
 GameObject:
   m_ObjectHideFlags: 0
@@ -1364,6 +1366,7 @@ MonoBehaviour:
   cardView: {fileID: 8611981024468310966, guid: 2aade4e2c120d7c48abb58f7bb3c069d, type: 3}
   canvas: {fileID: 250934935}
   interval: 250
+  AnimationSpeed: 0.1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

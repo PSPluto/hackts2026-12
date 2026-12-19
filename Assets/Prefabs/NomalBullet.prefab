@@ -98,7 +98,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Bullet.NormalBullet
   _rb: {fileID: 540347497274037844}
   _sphereCollider: {fileID: 5612203035069457166}
+  score: 1000
+  scoreMultiplier: 1.25
   startVelocity: 50
+  particlePrefab: {fileID: 0}
 --- !u!23 &8596528849690282184
 MeshRenderer:
   m_ObjectHideFlags: 0

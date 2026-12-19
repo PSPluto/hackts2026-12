@@ -1,5 +1,6 @@
 ﻿using System;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 namespace Bullet
 {
@@ -10,6 +11,10 @@ namespace Bullet
     {
         [SerializeField] protected Rigidbody _rb = new Rigidbody();
         [SerializeField] protected SphereCollider _sphereCollider = new SphereCollider();
+        [FormerlySerializedAs("_score")]
+        [Header("Score")]
+        [SerializeField,Tooltip("当たった時のスコア")] protected float score = 1000f;
+        [SerializeField,Tooltip("2つ以上の標的に当たった時のスコア倍率")] protected float scoreMultiplier = 1.25f;
         
         // == Events
         private void Start()
@@ -30,6 +35,22 @@ namespace Bullet
         }
         protected virtual void OnCollisionEnter(Collision collision)
         {
+            AddPoint(collision);
         }
+
+        private void AddPoint(Collision col)
+        {
+            if (col.gameObject.CompareTag("Card"))
+            {
+                var n = col.gameObject.GetComponent<Card.Card>();
+                n.Setpoint(score);
+                score += score * scoreMultiplier;
+            }
+            else
+            {
+                score = score * scoreMultiplier;
+            }
+        }
+        
     }
 }
