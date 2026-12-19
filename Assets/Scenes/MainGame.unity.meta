@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity.meta
 guid: 9bbb33f8f9843624885da6f33f1f63ce
+========
+guid: 0ced297186a5e474ba1adc9b95f0b15b
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity.meta
 DefaultImporter:
   externalObjects: {}
   userData: 

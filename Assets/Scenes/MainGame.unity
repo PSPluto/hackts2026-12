@@ -119,7 +119,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
 --- !u!1 &14591790
+========
+--- !u!1 &1546888130
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -127,9 +131,15 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
   - component: {fileID: 14591793}
   - component: {fileID: 14591792}
   - component: {fileID: 14591791}
+========
+  - component: {fileID: 1546888133}
+  - component: {fileID: 1546888132}
+  - component: {fileID: 1546888131}
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -137,21 +147,35 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
 --- !u!81 &14591791
+========
+--- !u!81 &1546888131
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
 AudioListener:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
   m_GameObject: {fileID: 14591790}
   m_Enabled: 1
 --- !u!20 &14591792
+========
+  m_GameObject: {fileID: 1546888130}
+  m_Enabled: 1
+--- !u!20 &1546888132
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
 Camera:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
   m_GameObject: {fileID: 14591790}
+========
+  m_GameObject: {fileID: 1546888130}
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 1
@@ -196,13 +220,21 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
 --- !u!4 &14591793
+========
+--- !u!4 &1546888133
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
   m_GameObject: {fileID: 14591790}
+========
+  m_GameObject: {fileID: 1546888130}
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 1, z: -10}
@@ -211,7 +243,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
 --- !u!1 &340868816
+========
+--- !u!1 &1897793251
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -219,8 +255,13 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
   - component: {fileID: 340868818}
   - component: {fileID: 340868817}
+========
+  - component: {fileID: 1897793253}
+  - component: {fileID: 1897793252}
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
   m_Layer: 0
   m_Name: Directional Light
   m_TagString: Untagged
@@ -228,13 +269,21 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
 --- !u!108 &340868817
+========
+--- !u!108 &1897793252
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
 Light:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
   m_GameObject: {fileID: 340868816}
+========
+  m_GameObject: {fileID: 1897793251}
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 1
@@ -293,13 +342,21 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
 --- !u!4 &340868818
+========
+--- !u!4 &1897793253
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
   m_GameObject: {fileID: 340868816}
+========
+  m_GameObject: {fileID: 1897793251}
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
   serializedVersion: 2
   m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
   m_LocalPosition: {x: 0, y: 3, z: 0}
@@ -312,5 +369,10 @@ Transform:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+<<<<<<<< HEAD:Assets/Scenes/MainGame.unity
   - {fileID: 14591793}
   - {fileID: 340868818}
+========
+  - {fileID: 1546888133}
+  - {fileID: 1897793253}
+>>>>>>>> origin/UI-Title:Assets/Scenes/MainGamescene.unity
