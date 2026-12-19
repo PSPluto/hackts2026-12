@@ -4,8 +4,7 @@ public class AudioManager : MonoBehaviour
 {
     public static AudioManager Instance;
     
-    [Header("*** Audio Settings ***")]
-    [SerializeField] private AudioClip shotSeClip;
+
     
     private AudioSource audioSource;
     
@@ -50,8 +49,9 @@ public class AudioManager : MonoBehaviour
     }
 
     // SE
-    public void PlayShotSE()
+    public void PlayShotSE(AudioClip shotSeClip,Vector3 position)
     {
+        transform.position = position;
         audioSource.PlayOneShot(shotSeClip);
     }
 }

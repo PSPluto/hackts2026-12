@@ -15,6 +15,7 @@ public class CardCollectArea : MonoBehaviour
         cardObj.GetCard(inventory);
         var cardPoint = cardObj.GetPoint();
         pointManager.AddPoint(cardPoint);
+        
         cardObj.CardDestroy();
     }
 }

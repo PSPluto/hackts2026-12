@@ -9,6 +9,7 @@ public class PlayerShot : MonoBehaviour
     [SerializeField] private GameObject _DefaultBulletPrefab;
     [SerializeField] private CardInventory _CardInventory;
     [SerializeField] private Transform _BulletSpawnPoint;
+    [SerializeField] private AudioClip _ShotSound;
 
     [Header("残りの行動数")] 
     [SerializeField] private int remainingActionCount = 12;
@@ -17,6 +18,9 @@ public class PlayerShot : MonoBehaviour
 
     public void OnAttack()
     {
+        Debug.Log(AudioManager.Instance == null);
+        Debug.Log(_ShotSound == null);
+        AudioManager.Instance.PlayShotSE(_ShotSound, transform.position);
         if (_CardInventory.GetCountList() == 0)
         {
             Instantiate(_DefaultBulletPrefab, gameObject.transform.position,
