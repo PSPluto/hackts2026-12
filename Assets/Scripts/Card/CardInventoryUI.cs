@@ -6,12 +6,17 @@ namespace Card
     public class CardInventoryUI : MonoBehaviour
     {
         private int selectedIndex = 0;
+        [SerializeField] private CardView cardView;
+        [SerializeField] private Canvas canvas;
+        
+        
 
         public void UpdateUI(List<CardData> cardList)
         {
             foreach (var card in cardList)
             {
-                Debug.Log(card.name);
+                CardView view = Instantiate(cardView, canvas.transform);
+                view.SetView(card);
             }
         }
     }
