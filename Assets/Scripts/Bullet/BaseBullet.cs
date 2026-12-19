@@ -16,7 +16,7 @@ namespace Bullet
         {
             StartDash();
         }
-        private void Update()
+        private void FixedUpdate()
         {
             OnMove();
         }
@@ -28,6 +28,8 @@ namespace Bullet
         protected virtual void OnMove()
         {
         }
-        
+        protected virtual void OnCollisionEnter(Collision collision)
+        {
+        }
     }
 }
