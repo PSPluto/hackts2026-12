@@ -16,6 +16,7 @@ public class CameraController : MonoBehaviour
     {
         // マウスカーソルを画面中央にロックし、非表示にする
         Cursor.lockState = CursorLockMode.Locked;
+        AudioManager.Instance.PlayGameBGM();
     }
     void Update()
     {
