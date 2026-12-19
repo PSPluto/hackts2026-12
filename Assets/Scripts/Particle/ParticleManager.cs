@@ -6,6 +6,8 @@ namespace Particle
     public class ParticleManager : MonoBehaviour
     {
         public static ParticleManager Instance;
+        
+        [SerializeField] private ParticleSystem particle;
 
         private void Awake()
         {
@@ -17,7 +19,7 @@ namespace Particle
         public void PlayParticle(Vector3 transformPosition, ParticleSystem particlePrefab)
         {
             ParticleSystem instance = Instantiate(particlePrefab, transformPosition, Quaternion.identity);
-            particlePrefab.Play();
+            particle.Play();
         }
     }
 }
