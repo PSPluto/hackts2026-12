@@ -14,8 +14,9 @@ namespace Card
             ui.UpdateUI(_cardList);
         }
 
-        public CardData UseCard(int index)
+        public CardData UseCard()
         {
+            var index = ui.selectedIndex;
             var ret = _cardList[index];
             RemoveCard(index);
             return ret;
@@ -25,6 +26,11 @@ namespace Card
         {
             _cardList.RemoveAt(index);
             ui.UpdateUI(_cardList);
+        }
+
+        public int GetCountList()
+        {
+            return _cardList.Count;
         }
     }
 }

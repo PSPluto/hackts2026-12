@@ -23,9 +23,10 @@ namespace Card
             rb.mass = cardData.Mass;
         }
 
-        private void CardDestroy()
+        public void CardDestroy()
         {
-            ParticleManager.Instance.PlayDestroyParticle(gameObject.transform.position);
+            Debug.Log("hoge");
+            // ParticleManager.Instance.PlayDestroyParticle(gameObject.transform.position);
             Destroy(gameObject);
         }
 

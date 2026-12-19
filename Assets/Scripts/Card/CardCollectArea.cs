@@ -11,7 +11,8 @@ public class CardCollectArea : MonoBehaviour
         if(!other.CompareTag("Card"))return;
         var cardObj = other.GetComponent<Card.Card>();
         cardObj.GetCard(inventory);
+        cardObj.CardDestroy();
 
-        
+
     }
 }
