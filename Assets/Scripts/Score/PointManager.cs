@@ -15,6 +15,7 @@ namespace Score
         public void AddPoint(float cardPoint)
         {
             Score += cardPoint;
+            Debug.Log(cardPoint);
         }
     }
 }

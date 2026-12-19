@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f2fe2d2b62647d3846c449cafe8a9da, type: 3}
+  m_Name: meteoBulletCard
+  m_EditorClassIdentifier: Assembly-CSharp::Card.CardData
+  <CardSprite>k__BackingField: {fileID: 21300000, guid: 885ddcf48f741f04a977ee786b8de662, type: 3}
+  <CardName>k__BackingField: "\u30E1\u30C6\u30AA\u5F3E"
+  <CardDescription>k__BackingField: "\u30E1\u30C6\u30AA\u306E\u5F3E"
+  <BulletPrefab>k__BackingField: {fileID: 124802830214100982, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
+  <Mass>k__BackingField: 50

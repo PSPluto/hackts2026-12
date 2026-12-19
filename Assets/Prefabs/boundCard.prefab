@@ -81,7 +81,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: f7e6c830e6befc3458c5fd042aaf8b8b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 7cd59a00a2340c44e99fe83637bbd94f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -194,7 +194,7 @@ GameObject:
   - component: {fileID: 4321253519469106689}
   - component: {fileID: 56398512193080603}
   m_Layer: 0
-  m_Name: Card
+  m_Name: boundCard
   m_TagString: Card
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -252,7 +252,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Card.Card
   rb: {fileID: 56398512193080603}
   boxCol: {fileID: 5265739778647887848}
-  cardData: {fileID: 11400000, guid: d4ee54c464c292145a924cd4bdbc6d84, type: 2}
+  cardData: {fileID: 11400000, guid: cb96bf3c04e10df428069d5837e55e3d, type: 2}
   _spriteRenderer: {fileID: 5451094979766089906}
   particlePrefab: {fileID: 0}
   pointMultiply: 1
@@ -265,7 +265,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6359577619954408930}
   serializedVersion: 5
-  m_Mass: 1
+  m_Mass: 10
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
