@@ -4,40 +4,39 @@ using UnityEngine.InputSystem;
 public class CameraController : MonoBehaviour
 {
     [Header("*** Camera Parameter ***")]
-    public float sensitivity = 10f; // ƒ}ƒEƒXŠ´“x
-    [SerializeField] private float xRotLimit; //ƒJƒƒ‰‚Ìã‰º‰ñ“]‚Ì§ŒÀ
-    [SerializeField] private float yRotLimit; //ƒJƒƒ‰‚Ì¶‰E‰ñ“]‚Ì§ŒÀ
+    public float sensitivity = 10f; // ãƒã‚¦ã‚¹æ„Ÿåº¦
+    [SerializeField] private float xRotLimit; //ã‚«ãƒ¡ãƒ©ã®ä¸Šä¸‹å›è»¢ã®åˆ¶é™
+    [SerializeField] private float yRotLimit; //ã‚«ãƒ¡ãƒ©ã®å·¦å³å›è»¢ã®åˆ¶é™
 
-    private Vector2 lookInput; // ƒ}ƒEƒX‚ÌˆÚ“®—Ê‚ğŠi”[‚·‚é•Ï”
-    private float xRotation = 20f; // ‚’¼•ûŒü‚Ì‰ñ“]Šp“x
-    private float yRotation = 60f; // …•½•ûŒü‚Ì‰ñ“]Šp“x
+    private Vector2 lookInput; // ãƒã‚¦ã‚¹ã®ç§»å‹•é‡ã‚’æ ¼ç´ã™ã‚‹å¤‰æ•°
+    private float xRotation = 20f; // å‚ç›´æ–¹å‘ã®å›è»¢è§’åº¦
+    private float yRotation = 60f; // æ°´å¹³æ–¹å‘ã®å›è»¢è§’åº¦
 
     void Start()
     {
-        // ƒ}ƒEƒXƒJ[ƒ\ƒ‹‚ğ‰æ–Ê’†‰›‚ÉƒƒbƒN‚µA”ñ•\¦‚É‚·‚é
+        // ãƒã‚¦ã‚¹ã‚«ãƒ¼ã‚½ãƒ«ã‚’ç”»é¢ä¸­å¤®ã«ãƒ­ãƒƒã‚¯ã—ã€éè¡¨ç¤ºã«ã™ã‚‹
         Cursor.lockState = CursorLockMode.Locked;
-        AudioManager.Instance.PlayGameBGM();
     }
     void Update()
     {
-        // ˆÚ“®—Ê‚ÉŠ´“x‚ÆŠÔ‚ğŠ|‚¯‚é
+        // ç§»å‹•é‡ã«æ„Ÿåº¦ã¨æ™‚é–“ã‚’æ›ã‘ã‚‹
         float mouseX = lookInput.x * sensitivity * Time.deltaTime;
         float mouseY = lookInput.y * sensitivity * Time.deltaTime;
 
-        // ‚’¼•ûŒü‚Ì‰ñ“]iã‰ºj
+        // å‚ç›´æ–¹å‘ã®å›è»¢ï¼ˆä¸Šä¸‹ï¼‰
         xRotation -= mouseY;
         yRotation += mouseX;
-        xRotation = Mathf.Clamp(xRotation, xRotLimit * -1, xRotLimit); // ã‰º‚Ì§ŒÀ
-        yRotation = Mathf.Clamp(yRotation, yRotLimit * -1, yRotLimit); // ¶‰E‚Ì§ŒÀ
+        xRotation = Mathf.Clamp(xRotation, xRotLimit * -1, xRotLimit); // ä¸Šä¸‹ã®åˆ¶é™
+        yRotation = Mathf.Clamp(yRotation, yRotLimit * -1, yRotLimit); // å·¦å³ã®åˆ¶é™
 
-        // ƒJƒƒ‰‚É‰ñ“]‚ğ“K—p
+        // ã‚«ãƒ¡ãƒ©ã«å›è»¢ã‚’é©ç”¨
         transform.localRotation = Quaternion.Euler(xRotation, yRotation, 0f);
     }
 
-    // Input System‚Ì Action ‚É•R‚Ã‚¯‚ÄŒÄ‚Ño‚·ƒƒ\ƒbƒh
+    // Input Systemã® Action ã«ç´ã¥ã‘ã¦å‘¼ã³å‡ºã™ãƒ¡ã‚½ãƒƒãƒ‰
     public void OnLook(InputValue value)
     {
-        // ƒ}ƒEƒX‚ÌˆÚ“®—ÊiDeltaj‚ğæ“¾
+        // ãƒã‚¦ã‚¹ã®ç§»å‹•é‡ï¼ˆDeltaï¼‰ã‚’å–å¾—
         lookInput = value.Get<Vector2>();
     }
 }

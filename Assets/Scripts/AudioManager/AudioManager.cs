@@ -5,14 +5,13 @@ public class AudioManager : MonoBehaviour
     public static AudioManager Instance;
     
     [Header("*** Audio Settings ***")]
-    [SerializeField] private AudioClip GameBgmClip;
     [SerializeField] private AudioClip shotSeClip;
     
     private AudioSource audioSource;
     
     private void Awake()
     {
-        if (Instance != null && Instance != this)
+        if (Instance != null)
         {
             Destroy(gameObject);
             return;
@@ -30,7 +29,6 @@ public class AudioManager : MonoBehaviour
     // BGMの再生
     public void PlayGameBGM()
     {
-        audioSource.clip = GameBgmClip;
         audioSource.loop = true; // ループさせる
         audioSource.Play();
     }
