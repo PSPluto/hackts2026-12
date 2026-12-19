@@ -99,6 +99,7 @@ MonoBehaviour:
   _rb: {fileID: 540347497274037844}
   _sphereCollider: {fileID: 5612203035069457166}
   startVelocity: 50
+  particlePrefab: {fileID: 4021103657954561960, guid: 5c755f9bc5253ea418e919994537dcc7, type: 3}
 --- !u!23 &8596528849690282184
 MeshRenderer:
   m_ObjectHideFlags: 0
