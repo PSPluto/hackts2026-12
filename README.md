@@ -14,7 +14,7 @@
 
 最終的なスコアは、射撃によってどれだけ観客を盛り上げられたかによって決まります。
 
-## 🎮 Game System
+## Game System
 
 ### Shooting System
 - 銃を使った照準・射撃
