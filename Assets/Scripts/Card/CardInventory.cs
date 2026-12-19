@@ -5,19 +5,26 @@ namespace Card
 {
     public class CardInventory : MonoBehaviour
     {
+        [SerializeField] private CardInventoryUI ui;
         private List<CardData> _cardList = new List<CardData>();
         
         public void AddCard(CardData card)
         {
             _cardList.Add(card);
+            ui.UpdateUI(_cardList);
         }
 
         public CardData UseCard(int index)
         {
             var ret = _cardList[index];
-            _cardList.RemoveAt(index);
-            
+            RemoveCard(index);
             return ret;
+        }
+
+        public void RemoveCard(int index)
+        {
+            _cardList.RemoveAt(index);
+            ui.UpdateUI(_cardList);
         }
     }
 }

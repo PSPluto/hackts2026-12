@@ -2,6 +2,7 @@
 using System.Net.Mime;
 using UnityEngine;
 using UnityEngine.Serialization;
+using Particle;
 
 namespace Card
 {
@@ -10,7 +11,8 @@ namespace Card
         [SerializeField] private Rigidbody rb;
         [SerializeField] private BoxCollider boxCol;
         [SerializeField] private CardData cardData;
-        [SerializeField]private SpriteRenderer _spriteRenderer;
+        [SerializeField] private SpriteRenderer _spriteRenderer;
+
 
 
         private void OnEnable()
@@ -21,5 +23,15 @@ namespace Card
             rb.mass = cardData.Mass;
         }
 
+        private void CardDestroy()
+        {
+            ParticleManager.Instance.PlayDestroyParticle(gameObject.transform.position);
+            Destroy(gameObject);
+        }
+
+        public void GetCard(CardInventory inventory)
+        {
+            inventory.AddCard(cardData);
+        }
     }
 }
