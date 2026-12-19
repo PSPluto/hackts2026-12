@@ -31,7 +31,7 @@ namespace Bullet
                 hitRb.AddExplosionForce(ExproPower, collision.GetContact(0).point, ExproRadius);
             }
             
-            ParticleManager.Instance.PlayDestroyParticle(gameObject.transform.position,  particlePrefab);
+            ParticleManager.Instance.PlayParticle(gameObject.transform.position,  particlePrefab);
         }
     }
 }

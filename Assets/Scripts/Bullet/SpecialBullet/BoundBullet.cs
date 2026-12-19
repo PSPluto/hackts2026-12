@@ -47,7 +47,7 @@ namespace Bullet
             
             _rb.AddForce(randomDir * bounceSpeed, ForceMode.VelocityChange);
             
-            ParticleManager.Instance.PlayDestroyParticle(gameObject.transform.position,  particlePrefab);
+            ParticleManager.Instance.PlayParticle(gameObject.transform.position,  particlePrefab);
         }
     }
 }

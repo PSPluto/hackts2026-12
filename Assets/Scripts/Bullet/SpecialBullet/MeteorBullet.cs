@@ -28,7 +28,7 @@ namespace Bullet
                 var hitRb = hit.gameObject.GetComponent<Rigidbody>();
                 hitRb.AddExplosionForce(ExproPower, collision.GetContact(0).point, ExproRadius);
             }
-            ParticleManager.Instance.PlayDestroyParticle(gameObject.transform.position,  particlePrefab);
+            ParticleManager.Instance.PlayParticle(gameObject.transform.position,  particlePrefab);
         }
     }
 }

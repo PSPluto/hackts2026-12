@@ -21,7 +21,7 @@ namespace Bullet
 
         protected override void OnCollisionEnter(Collision collision)
         {
-            ParticleManager.Instance.PlayDestroyParticle(gameObject.transform.position,  particlePrefab);
+            ParticleManager.Instance.PlayParticle(gameObject.transform.position,  particlePrefab);
         }
     }
 }
