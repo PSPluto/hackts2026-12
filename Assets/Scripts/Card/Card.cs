@@ -1,4 +1,5 @@
-﻿using System.Net.Mime;
+﻿using System;
+using System.Net.Mime;
 using UnityEngine;
 
 namespace Card
@@ -10,8 +11,10 @@ namespace Card
         [SerializeField] private BoxCollider coxCol;
         [SerializeField] private SpriteRenderer spriteRenderer;
         [SerializeField] private CardData cardData;
-        
-        
-        
+
+        private void OnEnable()
+        {
+            throw new NotImplementedException();
+        }
     }
 }
