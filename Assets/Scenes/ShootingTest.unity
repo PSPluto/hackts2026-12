@@ -245,6 +245,7 @@ GameObject:
   - component: {fileID: 285175276}
   - component: {fileID: 285175275}
   - component: {fileID: 285175278}
+  - component: {fileID: 285175279}
   - component: {fileID: 285175277}
   m_Layer: 0
   m_Name: Main Camera
@@ -429,8 +430,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe7892a07eadb0a438d72c3967dd1712, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerShot
-  _BaseBulletPrefab: {fileID: 97623897978632754, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
+  _BaseBulletPrefab: {fileID: 7323597066166004181, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
   _BulletSpawnPoint: {fileID: 1530268605}
+--- !u!114 &285175279
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 285175271}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e8eca6d71df56f49a5cd44aa3ce5091, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraZoom
 --- !u!1 &1082679589
 GameObject:
   m_ObjectHideFlags: 0
