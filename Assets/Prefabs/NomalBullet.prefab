@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 8596528849690282184}
   - component: {fileID: 8932077501934796742}
   m_Layer: 0
-  m_Name: BaseBullet
+  m_Name: NomalBullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
