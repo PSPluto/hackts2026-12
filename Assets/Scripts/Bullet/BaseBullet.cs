@@ -16,7 +16,7 @@ namespace Bullet
         {
             StartDash();
         }
-        private void Update()
+        private void FixedUpdate()
         {
             OnMove();
         }

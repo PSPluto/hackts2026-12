@@ -12,7 +12,7 @@ namespace Bullet
         }
         protected override void OnMove()
         {
-            _rb.AddForce(gameObject.transform.forward, ForceMode.Acceleration);
+            _rb.AddForce(gameObject.transform.forward * Time.fixedDeltaTime, ForceMode.Acceleration);
         }
     }
 }
