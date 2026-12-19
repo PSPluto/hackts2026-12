@@ -15,5 +15,5 @@ MonoBehaviour:
   <CardSprite>k__BackingField: {fileID: 21300000, guid: 2c93f2559d238d744afb80ebecdcfabe, type: 3}
   <CardName>k__BackingField: "\u3066\u3059\u3068"
   <CardDescription>k__BackingField: "\u3066\u3059\u3068\u3067\u3059"
-  <BulletPrefab>k__BackingField: {fileID: 124802830214100982, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
+  <BulletPrefab>k__BackingField: {fileID: 8854662925607451784, guid: edd42b8f5ea9fb1468942569979beb62, type: 3}
   <Mass>k__BackingField: 20
