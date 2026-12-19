@@ -1,3 +1,4 @@
+using Particle;
 using UnityEngine;
 
 namespace Bullet
@@ -5,6 +6,7 @@ namespace Bullet
     public class BoundBullet : BaseBullet
     {
         [SerializeField] private float startVelocity;
+        [SerializeField] private ParticleSystem particlePrefab;
 
         [Header("*** bounce settings ***")]
         [SerializeField] private int boundLimit;
@@ -44,6 +46,8 @@ namespace Bullet
             float bounceSpeed = Random.Range(minSpeed, maxSpeed);
             
             _rb.AddForce(randomDir * bounceSpeed, ForceMode.VelocityChange);
+            
+            ParticleManager.Instance.PlayDestroyParticle(gameObject.transform.position,  particlePrefab);
         }
     }
 }

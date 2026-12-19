@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Linq;
+using Particle;
 
 namespace Bullet
 {
@@ -9,6 +10,7 @@ namespace Bullet
         [SerializeField] private float LaunchAngle = 60f;
         [SerializeField] private float ExproPower = 5000f;
         [SerializeField] private float ExproRadius = 5000f;
+        [SerializeField] private ParticleSystem particlePrefab;
 
         protected override void StartDash()
         {
@@ -26,6 +28,7 @@ namespace Bullet
                 var hitRb = hit.gameObject.GetComponent<Rigidbody>();
                 hitRb.AddExplosionForce(ExproPower, collision.GetContact(0).point, ExproRadius);
             }
+            ParticleManager.Instance.PlayDestroyParticle(gameObject.transform.position,  particlePrefab);
         }
     }
 }
