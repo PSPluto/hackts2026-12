@@ -1,7 +1,6 @@
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.EventSystems;
-using UnityEngine.SceneManagement; 
 
 public class CustomButtonAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler, IPointerClickHandler
 {
@@ -42,6 +41,6 @@ public class CustomButtonAnimator : MonoBehaviour, IPointerEnterHandler, IPointe
     }
     public void ChangeScene(string sceneName)
     {
-        SceneManager.LoadScene(sceneName);
+        SceneTransitionManager.LoadScene(sceneName);
     }
 }

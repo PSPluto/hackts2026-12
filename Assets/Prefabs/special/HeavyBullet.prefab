@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 8854662925607451784}
   m_Layer: 0
   m_Name: HeavyBullet
-  m_TagString: Untagged
+  m_TagString: Bullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -159,4 +159,4 @@ MonoBehaviour:
   scoreMultiplier: 1.25
   startVelocity: 40
   GravityScale: 2
-  particlePrefab: {fileID: 0}
+  particlePrefab: {fileID: 8771972552311404799, guid: bbf9e36a48d6c5648a13889afab076fd, type: 3}

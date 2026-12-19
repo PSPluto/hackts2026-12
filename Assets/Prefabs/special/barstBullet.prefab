@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: -829963180312625462}
   m_Layer: 0
   m_Name: barstBullet
-  m_TagString: Untagged
+  m_TagString: Bullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -160,4 +160,4 @@ MonoBehaviour:
   startVelocity: 40
   ExproPower: 5
   ExproRadius: 1
-  particlePrefab: {fileID: 0}
+  particlePrefab: {fileID: 2433282508537954060, guid: 3ef3ae421f71c5c4e97fe12dc2fc6312, type: 3}

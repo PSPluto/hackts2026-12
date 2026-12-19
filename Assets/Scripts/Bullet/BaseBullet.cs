@@ -19,6 +19,7 @@ namespace Bullet
         // == Events
         private void Start()
         {
+            _rb.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
             StartDash();
         }
         private void FixedUpdate()

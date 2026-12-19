@@ -7,7 +7,7 @@ namespace Bullet
     {
         [SerializeField]  private float startVelocity;
         [SerializeField] private float GravityScale = 0.5f;
-        [SerializeField] private ParticleSystem particlePrefab;
+        [SerializeField] private GameObject particlePrefab;
 
         protected override void StartDash()
         {
@@ -24,7 +24,9 @@ namespace Bullet
 
         protected override void OnCollisionEnter(Collision collision)
         {
-            ParticleManager.Instance.PlayParticle(gameObject.transform.position,  particlePrefab);
+            if(!collision.gameObject.CompareTag("Card"))return;
+
+            ParticleManager.Instance.PlayParticle(  particlePrefab,gameObject.transform.position);
         }
     }
 }

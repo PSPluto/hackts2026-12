@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 8932077501934796742}
   m_Layer: 0
   m_Name: SpeedBullet
-  m_TagString: Untagged
+  m_TagString: Bullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -102,7 +102,7 @@ MonoBehaviour:
   scoreMultiplier: 1.25
   startVelocity: 50
   startSpeedMultiplier: 2
-  particlePrefab: {fileID: 0}
+  particlePrefab: {fileID: 5112403345868107898, guid: 6f34ef0d986e9db4199cf75805f79753, type: 3}
 --- !u!23 &8596528849690282184
 MeshRenderer:
   m_ObjectHideFlags: 0

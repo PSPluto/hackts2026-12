@@ -6,9 +6,6 @@ namespace Particle
     public class ParticleManager : MonoBehaviour
     {
         public static ParticleManager Instance;
-        
-        [SerializeField] private ParticleSystem particle;
-
         private void Awake()
         {
             if(Instance is not null) return;
@@ -16,10 +13,11 @@ namespace Particle
         }
 
         //TODO : パーティクル生成
-        public void PlayParticle(Vector3 transformPosition, ParticleSystem particlePrefab)
+        public void PlayParticle(GameObject particlePrefab, Vector3 position, float DestroyTime = 0)
         {
-            ParticleSystem instance = Instantiate(particlePrefab, transformPosition, Quaternion.identity);
-            particle.Play();
+            GameObject particle = Instantiate(particlePrefab ,position,  Quaternion.identity);
+            if(DestroyTime == 0) return;
+            Destroy(particle, DestroyTime);
         }
     }
 }

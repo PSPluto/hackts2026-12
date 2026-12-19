@@ -254,7 +254,7 @@ MonoBehaviour:
   boxCol: {fileID: 5265739778647887848}
   cardData: {fileID: 11400000, guid: 2c858e96cb6c8054ab1acd7ed6e68d68, type: 2}
   _spriteRenderer: {fileID: 5451094979766089906}
-  particlePrefab: {fileID: 0}
+  particlePrefab: {fileID: 1429954232896169633, guid: 83036083a4ebcd34f98131bd3cf6f4d2, type: 3}
   pointMultiply: 1
   Point: 100
 --- !u!54 &56398512193080603

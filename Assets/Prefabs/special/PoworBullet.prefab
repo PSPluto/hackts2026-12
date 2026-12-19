@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: -908358151993681382}
   m_Layer: 0
   m_Name: PoworBullet
-  m_TagString: Untagged
+  m_TagString: Bullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -159,4 +159,4 @@ MonoBehaviour:
   scoreMultiplier: 1.25
   startVelocity: 40
   bulletMass: 4
-  particlePrefab: {fileID: 0}
+  particlePrefab: {fileID: 7177991128484655659, guid: 59a35ab9f68edff40b6e5332bed330f5, type: 3}

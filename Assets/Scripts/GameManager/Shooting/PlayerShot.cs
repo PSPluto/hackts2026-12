@@ -2,7 +2,6 @@ using System.Collections;
 using System.Linq;
 using Card;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class PlayerShot : MonoBehaviour
 {
@@ -18,18 +17,24 @@ public class PlayerShot : MonoBehaviour
 
     public void OnAttack()
     {
+        if (remainingActionCount <= 0)
+        {
+            return;
+        }
         Debug.Log(AudioManager.Instance == null);
         Debug.Log(_ShotSound == null);
         AudioManager.Instance.PlayShotSE(_ShotSound, transform.position);
         if (_CardInventory.GetCountList() == 0)
         {
-            Instantiate(_DefaultBulletPrefab, gameObject.transform.position,
+            var obj = Instantiate(_DefaultBulletPrefab, gameObject.transform.position,
                 Quaternion.LookRotation(gameObject.transform.forward));
+            Destroy(obj, 1f);
         }
         else
         {
-            Instantiate(_CardInventory.UseCard().BulletPrefab.gameObject,
+            var obj = Instantiate(_CardInventory.UseCard().BulletPrefab.gameObject,
                 gameObject.transform.position, Quaternion.LookRotation(gameObject.transform.forward));
+            Destroy(obj, 1f);
         }
 
         remainingActionCount--;
@@ -42,14 +47,12 @@ public class PlayerShot : MonoBehaviour
     }
     private IEnumerator GameEndWait()
     {
-        if (FindObjectsByType<GameObject>(FindObjectsSortMode.None).Count(n => n.CompareTag("Bullet") == true) == 0)
+        while (FindObjectsByType<GameObject>(FindObjectsSortMode.None).Count(n => n.CompareTag("Bullet")) > 0)
         {
-            Cursor.lockState = CursorLockMode.None;
+            yield return new WaitForSeconds(0.2f);
+        }
 
-            SceneManager.LoadScene("Resultscene");
-            yield break;
-        } 
-        yield return  new WaitForSeconds(0.2f);
-        
+        Cursor.lockState = CursorLockMode.None;
+        SceneTransitionManager.LoadScene("ResultScene");
     }
 }

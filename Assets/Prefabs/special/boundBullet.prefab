@@ -13,11 +13,10 @@ GameObject:
   - component: {fileID: 5612203035069457166}
   - component: {fileID: 8596528849690282184}
   - component: {fileID: 8932077501934796742}
-  - component: {fileID: -1182223957828277758}
   - component: {fileID: 1633071592862169919}
   m_Layer: 0
   m_Name: boundBullet
-  m_TagString: Untagged
+  m_TagString: Bullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -142,25 +141,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7323597066166004181}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
---- !u!114 &-1182223957828277758
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7323597066166004181}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7563ebb163ba4a93babb59fe0184965c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Bullet.SlowFallBullet
-  _rb: {fileID: 540347497274037844}
-  _sphereCollider: {fileID: 5612203035069457166}
-  score: 1000
-  scoreMultiplier: 1.25
-  startVelocity: 50
-  GravityScale: 0.5
-  particlePrefab: {fileID: 0}
 --- !u!114 &1633071592862169919
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -178,7 +158,7 @@ MonoBehaviour:
   score: 1000
   scoreMultiplier: 1.25
   startVelocity: 50
-  particlePrefab: {fileID: 0}
+  particlePrefab: {fileID: 141433446842962269, guid: 9fe8f8b3288e45a44af36ff8aa04486e, type: 3}
   boundLimit: 3
   minSpeed: 30
   maxSpeed: 40

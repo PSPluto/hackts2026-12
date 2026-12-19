@@ -6,7 +6,7 @@ namespace Bullet
     public class BoundBullet : BaseBullet
     {
         [SerializeField] private float startVelocity;
-        [SerializeField] private ParticleSystem particlePrefab;
+        [SerializeField] private GameObject particlePrefab;
 
         [Header("*** bounce settings ***")]
         [SerializeField] private int boundLimit;
@@ -47,7 +47,8 @@ namespace Bullet
             
             _rb.AddForce(randomDir * bounceSpeed, ForceMode.VelocityChange);
             
-            ParticleManager.Instance.PlayParticle(gameObject.transform.position,  particlePrefab);
+            if(!collision.gameObject.CompareTag("Card"))return;
+            ParticleManager.Instance.PlayParticle(  particlePrefab,gameObject.transform.position);
         }
     }
 }

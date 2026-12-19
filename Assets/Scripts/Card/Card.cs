@@ -12,7 +12,7 @@ namespace Card
         [SerializeField] private BoxCollider boxCol;
         [SerializeField] private CardData cardData;
         [SerializeField] private SpriteRenderer _spriteRenderer;
-        [SerializeField] private ParticleSystem particlePrefab;
+        [SerializeField] private GameObject particlePrefab;
         [Header("ポイント")] [SerializeField] private float pointMultiply;
         public float Point;
         
@@ -26,7 +26,7 @@ namespace Card
 
         public void CardDestroy()
         {
-            ParticleManager.Instance.PlayParticle(this.gameObject.transform.position, particlePrefab);
+            ParticleManager.Instance.PlayParticle(particlePrefab,this.gameObject.transform.position );
             Destroy(gameObject);
         }
 

@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: -794598177206781230}
   m_Layer: 0
   m_Name: MeteorBullet
-  m_TagString: Untagged
+  m_TagString: Bullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -161,4 +161,4 @@ MonoBehaviour:
   LaunchAngle: 60
   ExproPower: 5000
   ExproRadius: 10
-  particlePrefab: {fileID: 0}
+  particlePrefab: {fileID: 2504214343621411470, guid: 3ed0d324122d7b24eaec75c55c74aafc, type: 3}

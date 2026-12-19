@@ -8,13 +8,13 @@ public class PartixleManager : MonoBehaviour
 
     private void Awake()
     {
-        if (Instance != null && Instance != this)
+        if (Instance != null || Instance != this)
             Instance = this;
     }
 
-    public void PlayParticle(GameObject particlePrefab, Vector3 position, Quaternion rotation, float DestroyTime)
+    public void PlayParticle(GameObject particlePrefab, Vector3 position, float DestroyTime)
     {
-        GameObject particle = Instantiate(particlePrefab, position, rotation);
+        GameObject particle = Instantiate(particlePrefab, position,  Quaternion.identity);
         Destroy(particle, DestroyTime);
     }
 }
