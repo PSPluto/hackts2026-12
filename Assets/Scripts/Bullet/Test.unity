@@ -373,7 +373,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 540347497274037844, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
       propertyPath: m_Mass
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 540347497274037844, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
       propertyPath: m_CollisionDetection
@@ -462,16 +462,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7323597066166004181, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 562617402}
-    - targetCorrespondingSourceObject: {fileID: 7323597066166004181, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 562617403}
-    - targetCorrespondingSourceObject: {fileID: 7323597066166004181, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 562617408}
-    - targetCorrespondingSourceObject: {fileID: 7323597066166004181, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 562617409}
   m_SourcePrefab: {fileID: 100100000, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
 --- !u!1 &562617395 stripped
 GameObject:
@@ -488,55 +479,7 @@ Rigidbody:
   m_CorrespondingSourceObject: {fileID: 540347497274037844, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
   m_PrefabInstance: {fileID: 274283241}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &562617402
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 562617395}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c7f339269160452ca03958c5e93c02d4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Bullet.SpeedBullet
-  _rb: {fileID: 562617400}
-  _sphereCollider: {fileID: 562617399}
-  startVelocity: 20
-  startSpeedMultiplier: 2
---- !u!114 &562617403
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 562617395}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ab20b96fbdda4c099cd1de4f0bbaf3b1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Bullet.HeavyBullet
-  _rb: {fileID: 562617400}
-  _sphereCollider: {fileID: 562617399}
-  startVelocity: 20
-  GravityScale: 2.3
 --- !u!114 &562617408
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 562617395}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ec3beb86337a4d0295cc5483305206f4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Bullet.PhysicsBullet
-  _rb: {fileID: 562617400}
-  _sphereCollider: {fileID: 562617399}
-  startVelocity: 20
-  bulletMass: 4
---- !u!114 &562617409
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -545,17 +488,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 562617395}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0e8835dcc057473296434a272fa52e64, type: 3}
+  m_Script: {fileID: 11500000, guid: 7563ebb163ba4a93babb59fe0184965c, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Bullet.BoundBullet
+  m_EditorClassIdentifier: Assembly-CSharp::Bullet.SlowFallBullet
   _rb: {fileID: 562617400}
   _sphereCollider: {fileID: 562617399}
   startVelocity: 20
-  boundLimit: 3
-  minSpeed: 8
-  maxSpeed: 15
-  randomAngle: 0.5
-  boundCount: 0
+  GravityScale: 0.5
 --- !u!1 &576246225
 GameObject:
   m_ObjectHideFlags: 0
@@ -1011,11 +950,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 124802830214100982, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 124802830214100982, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
       propertyPath: startVelocity
-      value: 40
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 540347497274037844, guid: 506cfc70aafbb5645ad206826c1bae05, type: 3}
       propertyPath: m_CollisionDetection

@@ -22,13 +22,7 @@ namespace Bullet
         protected override void OnCollisionEnter(Collision collision)
         {
             Collider[] Cards = Physics.OverlapSphere(gameObject.transform.position, 2f);
-            foreach (var c in Cards)
-            {
-                Debug.Log(c.gameObject.name);
-                
-            }
             var hitCard = Cards.Where(n => n.gameObject.CompareTag("Card"));
-            Debug.Log(hitCard.Count());
             foreach (var hit in hitCard)
             {
                 var hitRb = hit.gameObject.GetComponent<Rigidbody>();

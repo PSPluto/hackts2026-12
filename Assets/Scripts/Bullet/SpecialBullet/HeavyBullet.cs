@@ -9,7 +9,6 @@ namespace Bullet
         
         protected override void StartDash()
         {
-            
             _rb.AddForce(gameObject.transform.forward * startVelocity, ForceMode.VelocityChange);
         }
 
