@@ -12,9 +12,8 @@ namespace Card
         [SerializeField] private BoxCollider boxCol;
         [SerializeField] private CardData cardData;
         [SerializeField] private SpriteRenderer _spriteRenderer;
-
-
-
+        [SerializeField] private ParticleSystem particlePrefab;
+        
         private void OnEnable()
         {
             if (cardData is null) throw new NullReferenceException("CardData が nullです");
@@ -23,10 +22,9 @@ namespace Card
             rb.mass = cardData.Mass;
         }
 
-        public void CardDestroy()
+        private void CardDestroy()
         {
-            Debug.Log("hoge");
-            // ParticleManager.Instance.PlayDestroyParticle(gameObject.transform.position);
+            ParticleManager.Instance.PlayParticle(this.gameObject.transform.position, particlePrefab);
             Destroy(gameObject);
         }
 
