@@ -1,20 +1,25 @@
 ﻿using System;
 using System.Net.Mime;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 namespace Card
 {
-    [RequireComponent(typeof(BoxCollider), typeof(SpriteRenderer),typeof(Rigidbody))]
     public class Card : MonoBehaviour
     {
         [SerializeField] private Rigidbody rb;
-        [SerializeField] private BoxCollider coxCol;
-        [SerializeField] private SpriteRenderer spriteRenderer;
+        [SerializeField] private BoxCollider boxCol;
         [SerializeField] private CardData cardData;
+        [SerializeField]private SpriteRenderer _spriteRenderer;
+
 
         private void OnEnable()
         {
-            throw new NotImplementedException();
+            if (cardData is null) throw new NullReferenceException("CardData が nullです");
+            
+            _spriteRenderer.sprite = cardData.CardSprite;
+            rb.mass = cardData.Mass;
         }
+
     }
 }
