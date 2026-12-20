@@ -49,7 +49,7 @@ public class PlayerShot : MonoBehaviour
     {
         while (FindObjectsByType<GameObject>(FindObjectsSortMode.None).Count(n => n.CompareTag("Bullet")) > 0)
         {
-            yield return new WaitForSeconds(0.2f);
+            yield return new WaitForSeconds(1f);
         }
 
         Cursor.lockState = CursorLockMode.None;

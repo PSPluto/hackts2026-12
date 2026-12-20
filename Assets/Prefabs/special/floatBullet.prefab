@@ -159,7 +159,7 @@ MonoBehaviour:
   score: 1000
   scoreMultiplier: 1.25
   startVelocity: 50
-  GravityScale: 0.5
+  GravityScale: 0.25
   particlePrefab: {fileID: 141433446842962269, guid: 9fe8f8b3288e45a44af36ff8aa04486e, type: 3}
 --- !u!96 &-8619472439027713910
 TrailRenderer:

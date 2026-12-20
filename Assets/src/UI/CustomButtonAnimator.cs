@@ -5,7 +5,8 @@ using UnityEngine.EventSystems;
 public class CustomButtonAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler, IPointerClickHandler
 {
     private Animator animator;
-
+    [SerializeField] private AudioClip btnSe;
+    
     [Header("ボタンを押したときの処理")]
     public UnityEvent onClickAction;
 
@@ -41,6 +42,7 @@ public class CustomButtonAnimator : MonoBehaviour, IPointerEnterHandler, IPointe
     }
     public void ChangeScene(string sceneName)
     {
+        AudioManager.Instance.PlayShotSE2D(btnSe);
         SceneTransitionManager.LoadScene(sceneName);
     }
 }

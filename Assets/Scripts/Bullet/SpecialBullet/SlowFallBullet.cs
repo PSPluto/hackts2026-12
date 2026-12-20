@@ -27,6 +27,8 @@ namespace Bullet
             if(!collision.gameObject.CompareTag("Card"))return;
 
             ParticleManager.Instance.PlayParticle(  particlePrefab,gameObject.transform.position);
+            base.OnCollisionEnter(collision);
+
         }
     }
 }

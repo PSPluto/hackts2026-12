@@ -322,6 +322,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9d87e8414a7452748a792505d57305ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CustomButtonAnimator
+  btnSe: {fileID: 8300000, guid: f1d6447a4a8a571469abb4b0a395beba, type: 3}
   onClickAction:
     m_PersistentCalls:
       m_Calls:
@@ -1536,6 +1537,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9d87e8414a7452748a792505d57305ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CustomButtonAnimator
+  btnSe: {fileID: 8300000, guid: f1d6447a4a8a571469abb4b0a395beba, type: 3}
   onClickAction:
     m_PersistentCalls:
       m_Calls:

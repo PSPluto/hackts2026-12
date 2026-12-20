@@ -101,7 +101,7 @@ MonoBehaviour:
   _sphereCollider: {fileID: 5612203035069457166}
   score: 1000
   scoreMultiplier: 1.25
-  startVelocity: 50
+  startVelocity: 40
   startSpeedMultiplier: 2
   particlePrefab: {fileID: 5112403345868107898, guid: 6f34ef0d986e9db4199cf75805f79753, type: 3}
 --- !u!23 &8596528849690282184

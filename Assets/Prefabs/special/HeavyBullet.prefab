@@ -46,7 +46,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7323597066166004181}
   serializedVersion: 5
-  m_Mass: 1
+  m_Mass: 10
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -159,8 +159,8 @@ MonoBehaviour:
   _sphereCollider: {fileID: 5612203035069457166}
   score: 2000
   scoreMultiplier: 1.25
-  startVelocity: 40
-  GravityScale: 2
+  startVelocity: 60
+  GravityScale: 1.5
   particlePrefab: {fileID: 8771972552311404799, guid: bbf9e36a48d6c5648a13889afab076fd, type: 3}
 --- !u!199 &6733056643320795055
 ParticleSystemRenderer:

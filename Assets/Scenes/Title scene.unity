@@ -649,6 +649,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9d87e8414a7452748a792505d57305ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CustomButtonAnimator
+  btnSe: {fileID: 8300000, guid: 6ab004abb6c35b749af244c2167df514, type: 3}
   onClickAction:
     m_PersistentCalls:
       m_Calls:
@@ -1114,7 +1115,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 40a8d523ab96808438e93dfa1288aaaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  shotSeClip: {fileID: 0}
+  bgmDuckVolume: 0.2
+  bgmDuckFadeDuration: 0.08
 --- !u!4 &1915004114
 Transform:
   m_ObjectHideFlags: 0
