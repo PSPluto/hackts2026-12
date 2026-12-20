@@ -1461,6 +1461,11 @@ MonoBehaviour:
   collectArea: {fileID: 1082679594}
   inventory: {fileID: 2093206562}
   pointManager: {fileID: 1330556484}
+  SoundLevel1: {fileID: 8300000, guid: 787bbd99da8fc9446ad775cf821cbe63, type: 3}
+  level2Threshold: 200
+  SoundLevel2: {fileID: 8300000, guid: 93cde7bdd6d657a40b307630853cd329, type: 3}
+  level3Threshold: 300
+  SoundLevel3: {fileID: 8300000, guid: e610bb9128e50534ab8afc4f05bf7c58, type: 3}
 --- !u!1 &1157837736
 GameObject:
   m_ObjectHideFlags: 0
