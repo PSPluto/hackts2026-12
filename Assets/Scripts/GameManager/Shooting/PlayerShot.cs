@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Linq;
 using Card;
+using TMPro;
 using UnityEngine;
 
 public class PlayerShot : MonoBehaviour
@@ -9,11 +10,17 @@ public class PlayerShot : MonoBehaviour
     [SerializeField] private CardInventory _CardInventory;
     [SerializeField] private Transform _BulletSpawnPoint;
     [SerializeField] private AudioClip _ShotSound;
+    [SerializeField] private TextMeshProUGUI countText;
 
     [Header("残りの行動数")] 
     [SerializeField] private int remainingActionCount = 12;
     
     private Coroutine coroutine;
+
+    void Update()
+    {
+        countText.text = ($"のこり:{remainingActionCount}発");
+    }
 
     public void OnAttack()
     {
