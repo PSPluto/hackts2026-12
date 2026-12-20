@@ -24,17 +24,17 @@ public class CardCollectArea : MonoBehaviour
 
         if (cardPoint <= level2Threshold)
         {
-            AudioManager.Instance.PlayShotSE(SoundLevel1, transform.position);
+            AudioManager.Instance.PlayShotSE2D(SoundLevel1);
         }
         else
         {
             if (cardPoint <= level3Threshold)
             {
-                AudioManager.Instance.PlayShotSE(SoundLevel2, transform.position);
+                AudioManager.Instance.PlayShotSE2D(SoundLevel2);
             }
             else
             {
-                AudioManager.Instance.PlayShotSE(SoundLevel3, transform.position);
+                AudioManager.Instance.PlayShotSE2D(SoundLevel3);
             }
         }
         cardObj.CardDestroy();

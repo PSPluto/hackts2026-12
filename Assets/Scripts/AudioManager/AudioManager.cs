@@ -54,4 +54,31 @@ public class AudioManager : MonoBehaviour
         transform.position = position;
         audioSource.PlayOneShot(shotSeClip);
     }
+
+    public void PlayShotSE2D(AudioClip shotSeClip)
+    {
+        if (shotSeClip == null)
+        {
+            Debug.LogError("SE clip is not assigned.", this);
+            return;
+        }
+
+        if (audioSource == null)
+        {
+            Debug.LogError("AudioSource component is missing.", this);
+            return;
+        }
+
+        var oneShotObject = new GameObject($"2D SE - {shotSeClip.name}");
+        oneShotObject.transform.SetParent(transform, false);
+
+        var oneShotSource = oneShotObject.AddComponent<AudioSource>();
+        oneShotSource.playOnAwake = false;
+        oneShotSource.spatialBlend = 0f;
+        oneShotSource.volume = audioSource.volume;
+        oneShotSource.outputAudioMixerGroup = audioSource.outputAudioMixerGroup;
+        oneShotSource.PlayOneShot(shotSeClip);
+
+        Destroy(oneShotObject, shotSeClip.length);
+    }
 }
