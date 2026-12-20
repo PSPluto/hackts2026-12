@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8065865618190706488}
-  - component: {fileID: 5451094979766089906}
+  - component: {fileID: 1105135988522115983}
   m_Layer: 0
   m_Name: sprite
   m_TagString: Untagged
@@ -32,7 +32,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3518416305498166832}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &5451094979766089906
+--- !u!212 &1105135988522115983
 SpriteRenderer:
   serializedVersion: 2
   m_ObjectHideFlags: 0
@@ -209,7 +209,7 @@ Transform:
   m_GameObject: {fileID: 6359577619954408930}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 4.28, z: 0}
+  m_LocalPosition: {x: 0.053226694, y: -0.71971655, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -253,7 +253,7 @@ MonoBehaviour:
   rb: {fileID: 56398512193080603}
   boxCol: {fileID: 5265739778647887848}
   cardData: {fileID: 11400000, guid: cb96bf3c04e10df428069d5837e55e3d, type: 2}
-  _spriteRenderer: {fileID: 5451094979766089906}
+  _spriteRenderer: {fileID: 1105135988522115983}
   particlePrefab: {fileID: 1429954232896169633, guid: 83036083a4ebcd34f98131bd3cf6f4d2, type: 3}
   pointMultiply: 1
   Point: 100
